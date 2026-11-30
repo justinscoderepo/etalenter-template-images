@@ -17,6 +17,13 @@ Age groups collapse the 189 distinct group names down to ten real bands.
 Referenced from `etaletnerStaticDb` as the `ImageUrl` on each category, age group, competition
 item and competition row.
 
+## Competition image batches
+
+- Start with distinct competition items that have no image. Reuse an existing image for equivalent variants. Create a separate image when the equipment, action, or format needs a visibly different scene.
+- Use neutral sportswear, props, and settings. Include religious or cultural clothing, symbols, and decorations only when they are part of the competition itself.
+- Keep the flat vector style on white backgrounds with color on participants, equipment, and playing surfaces. Generate grids of nine, then crop each valid panel to a 1200 × 800 WebP in `items/`.
+- Update the relevant image references in `etaletnerStaticDb` and commit both repositories. Recreate an existing image only when it has been identified for correction.
+
 ## `_old` files
 
 Each image has a `<key>_old.webp` alongside it holding the earlier photographic version, kept for
