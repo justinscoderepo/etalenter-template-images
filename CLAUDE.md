@@ -13,3 +13,13 @@ Owner rule, 2026-11-25. For every OpenAI text/API call (code, scripts, loops, ag
 - Free usage applies only to traffic shared with OpenAI: never send personal or participant data.
 - A stricter project rule still applies (for example, no `gpt-4.1` for competition guide content).
 
+
+## Mandatory: make thumbnails for new or changed card images
+
+etalenter.com cards load `items/thumbs/<name>.webp` and `categories/thumbs/<name>.webp` (480px wide). After adding or changing any image in `items/` or `categories/`, run this from the repo root and commit the thumbnails in the same commit:
+
+```bash
+NODE_PATH=../etalenterwordpress/nextjs/node_modules node tools/make-thumbs.cjs
+```
+
+A missing thumbnail does not break the page (it falls back to the full image), but it costs a failed request and a slow load.
