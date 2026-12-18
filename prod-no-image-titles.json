@@ -1,0 +1,2346 @@
+{
+ "hit": [
+  [
+   "100 meters Backstroke",
+   1
+  ],
+  [
+   "100 meters Breaststroke",
+   1
+  ],
+  [
+   "100 meters Butterfly",
+   1
+  ],
+  [
+   "100 meters Freestyle",
+   1
+  ],
+  [
+   "100 meters Hurdles",
+   1
+  ],
+  [
+   "1000 meters Skating",
+   1
+  ],
+  [
+   "110 meters Hurdles",
+   1
+  ],
+  [
+   "3 km Walk",
+   1
+  ],
+  [
+   "300 meters Skating",
+   1
+  ],
+  [
+   "4x50 meters Freestyle Relay",
+   1
+  ],
+  [
+   "5 km Walk",
+   1
+  ],
+  [
+   "50 meters Backstroke",
+   1
+  ],
+  [
+   "50 meters Breaststroke",
+   1
+  ],
+  [
+   "50 meters Butterfly",
+   1
+  ],
+  [
+   "50 meters Freestyle",
+   1
+  ],
+  [
+   "500 meters Skating",
+   1
+  ],
+  [
+   "800 meters",
+   1
+  ],
+  [
+   "Arabana muttu",
+   1
+  ],
+  [
+   "Artistic swimming Team",
+   1
+  ],
+  [
+   "Bible Reference",
+   4
+  ],
+  [
+   "Calligraphy",
+   1
+  ],
+  [
+   "DECLAMATION",
+   1
+  ],
+  [
+   "Discus throw",
+   2
+  ],
+  [
+   "Duet",
+   1
+  ],
+  [
+   "Film song",
+   1
+  ],
+  [
+   "Group Song",
+   2
+  ],
+  [
+   "Handwriting",
+   1
+  ],
+  [
+   "High jump",
+   2
+  ],
+  [
+   "Hockey",
+   1
+  ],
+  [
+   "Instrumental Music - Keyboard",
+   5
+  ],
+  [
+   "Instrumental Music - STRING",
+   1
+  ],
+  [
+   "Instrumental Music Wind",
+   1
+  ],
+  [
+   "Javelin Throw",
+   2
+  ],
+  [
+   "Kol kali",
+   1
+  ],
+  [
+   "Lawn Tennis",
+   1
+  ],
+  [
+   "Light music",
+   1
+  ],
+  [
+   "Light Music - Solo",
+   8
+  ],
+  [
+   "Long jump",
+   1
+  ],
+  [
+   "Marathon",
+   1
+  ],
+  [
+   "Mime",
+   1
+  ],
+  [
+   "Nadanpattu Group",
+   1
+  ],
+  [
+   "Patriotic song",
+   1
+  ],
+  [
+   "Poem",
+   10
+  ],
+  [
+   "Public Speaking",
+   1
+  ],
+  [
+   "Shot put",
+   1
+  ],
+  [
+   "Sudoku",
+   1
+  ],
+  [
+   "Theme Dance",
+   1
+  ],
+  [
+   "Thiruvathira",
+   1
+  ],
+  [
+   "Triple jump",
+   2
+  ],
+  [
+   "Verses Competition",
+   1
+  ],
+  [
+   "Verses Recitation",
+   2
+  ],
+  [
+   "Verses Writing",
+   18
+  ],
+  [
+   "Water Color Painting",
+   2
+  ],
+  [
+   "Yoga (Artistic)",
+   1
+  ]
+ ],
+ "miss": [
+  [
+   "Verse Telling",
+   21
+  ],
+  [
+   "Instrumental Music Western",
+   16
+  ],
+  [
+   "Group Song (Vocal)",
+   14
+  ],
+  [
+   "Music Wind Type",
+   14
+  ],
+  [
+   "Instrumental Music (Western)",
+   13
+  ],
+  [
+   "Music Electronic Type",
+   13
+  ],
+  [
+   "Bible Painting",
+   12
+  ],
+  [
+   "Music Laya Type",
+   12
+  ],
+  [
+   "Music Western",
+   12
+  ],
+  [
+   "Drawing and Coloring",
+   9
+  ],
+  [
+   "General Bible Quiz",
+   9
+  ],
+  [
+   "Instrumental Music - Strings",
+   9
+  ],
+  [
+   "Verse Recitation",
+   9
+  ],
+  [
+   "STORY",
+   8
+  ],
+  [
+   "Instrumental Music - Electronics",
+   7
+  ],
+  [
+   "Arabic Dance",
+   6
+  ],
+  [
+   "Group Action Song",
+   6
+  ],
+  [
+   "Classical Music - Hindustani",
+   5
+  ],
+  [
+   "Mapilla Pattu",
+   5
+  ],
+  [
+   "National Anthem - Indian",
+   5
+  ],
+  [
+   "Organ Recita",
+   5
+  ],
+  [
+   "Singing Karaoke",
+   5
+  ],
+  [
+   "Attend Youth Camp",
+   4
+  ],
+  [
+   "Electronic",
+   4
+  ],
+  [
+   "Elecution",
+   4
+  ],
+  [
+   "GROUP QUIZ",
+   4
+  ],
+  [
+   "Instrumental Music - Wind & String/Percussion",
+   4
+  ],
+  [
+   "Story Telling Malayalam",
+   4
+  ],
+  [
+   "Wind Instrumental",
+   4
+  ],
+  [
+   "Creative Art",
+   3
+  ],
+  [
+   "Drawing & Coloring",
+   3
+  ],
+  [
+   "Electronic Type",
+   3
+  ],
+  [
+   "ELOCUTION ENGLISH",
+   3
+  ],
+  [
+   "Group Song Kids",
+   3
+  ],
+  [
+   "HAND WRITING MALAYALAM",
+   3
+  ],
+  [
+   "Instrument Music",
+   3
+  ],
+  [
+   "Instrumental Music Laya Eastern",
+   3
+  ],
+  [
+   "Memory Verses Oral",
+   3
+  ],
+  [
+   "Memory Verses Writing",
+   3
+  ],
+  [
+   "Naadan Pattu",
+   3
+  ],
+  [
+   "RECITATION MALAYALAM",
+   3
+  ],
+  [
+   "Sample Dance",
+   3
+  ],
+  [
+   "String Type",
+   3
+  ],
+  [
+   "Words Writing",
+   3
+  ],
+  [
+   "Arabic Song",
+   2
+  ],
+  [
+   "Attend Youth Camp On Spot",
+   2
+  ],
+  [
+   "Electronic Keyboard",
+   2
+  ],
+  [
+   "Grande Bible Quiz",
+   2
+  ],
+  [
+   "Instrument Music - Electronic Type",
+   2
+  ],
+  [
+   "Instrument Music - Percussion",
+   2
+  ],
+  [
+   "Instrument Music - String Type",
+   2
+  ],
+  [
+   "Instrument Music Electronic Type",
+   2
+  ],
+  [
+   "Instrumental Music - Electronic",
+   2
+  ],
+  [
+   "Instrumental Music - Wind and String",
+   2
+  ],
+  [
+   "Instrumental Music Laya Classical",
+   2
+  ],
+  [
+   "Instrumental Music Laya Western",
+   2
+  ],
+  [
+   "Madh song",
+   2
+  ],
+  [
+   "Mimicri",
+   2
+  ],
+  [
+   "Participation",
+   2
+  ],
+  [
+   "Relay",
+   2
+  ],
+  [
+   "RJ Hunt",
+   2
+  ],
+  [
+   "Short Story telling",
+   2
+  ],
+  [
+   "Song Female",
+   2
+  ],
+  [
+   "Song Male",
+   2
+  ],
+  [
+   "Tune a Song",
+   2
+  ],
+  [
+   "Verse",
+   2
+  ],
+  [
+   "Verse Memorization",
+   2
+  ],
+  [
+   "Verse Saying",
+   2
+  ],
+  [
+   "????????",
+   2
+  ],
+  [
+   "??????????",
+   2
+  ],
+  [
+   "??????",
+   2
+  ],
+  [
+   "????????",
+   2
+  ],
+  [
+   "??????",
+   2
+  ],
+  [
+   "???????",
+   2
+  ],
+  [
+   "????????",
+   2
+  ],
+  [
+   "??????? ?????????",
+   2
+  ],
+  [
+   "????????",
+   2
+  ],
+  [
+   "???",
+   2
+  ],
+  [
+   "?????? ?????",
+   2
+  ],
+  [
+   "???????",
+   2
+  ],
+  [
+   "?????????? ???",
+   2
+  ],
+  [
+   "??????????",
+   2
+  ],
+  [
+   "????????",
+   2
+  ],
+  [
+   "????? ????????",
+   2
+  ],
+  [
+   "????????",
+   2
+  ],
+  [
+   "??????? ????????",
+   2
+  ],
+  [
+   "+102 kg",
+   1
+  ],
+  [
+   "+67 kg",
+   1
+  ],
+  [
+   "+80 kg",
+   1
+  ],
+  [
+   "+81 kg",
+   1
+  ],
+  [
+   "+92 kg",
+   1
+  ],
+  [
+   "10 km open water",
+   1
+  ],
+  [
+   "10 m platform",
+   1
+  ],
+  [
+   "10 metre air pistol",
+   1
+  ],
+  [
+   "10 metre air pistol team",
+   1
+  ],
+  [
+   "10 metre air rifle",
+   1
+  ],
+  [
+   "10 metre air rifle team",
+   1
+  ],
+  [
+   "10,000 metres",
+   1
+  ],
+  [
+   "100 m backstroke",
+   1
+  ],
+  [
+   "100 m breaststroke",
+   1
+  ],
+  [
+   "100 m butterfly",
+   1
+  ],
+  [
+   "100 m freestyle",
+   1
+  ],
+  [
+   "100 Meter Race",
+   1
+  ],
+  [
+   "100 metres",
+   1
+  ],
+  [
+   "100 metres hurdles",
+   1
+  ],
+  [
+   "102 kg",
+   1
+  ],
+  [
+   "110 metres hurdles",
+   1
+  ],
+  [
+   "125 kg",
+   1
+  ],
+  [
+   "130 kg",
+   1
+  ],
+  [
+   "1500 m freestyle",
+   1
+  ],
+  [
+   "1500 metres",
+   1
+  ],
+  [
+   "20 kilometres walk",
+   1
+  ],
+  [
+   "200 m backstroke",
+   1
+  ],
+  [
+   "200 m breaststroke",
+   1
+  ],
+  [
+   "200 m butterfly",
+   1
+  ],
+  [
+   "200 m freestyle",
+   1
+  ],
+  [
+   "200 m individual medley",
+   1
+  ],
+  [
+   "200 Meter Race",
+   1
+  ],
+  [
+   "200 metres",
+   1
+  ],
+  [
+   "25 Meter Race",
+   1
+  ],
+  [
+   "25 metre pistol",
+   1
+  ],
+  [
+   "25 metre rapid fire pistol",
+   1
+  ],
+  [
+   "3 m springboard",
+   1
+  ],
+  [
+   "3000 metres steeplechase",
+   1
+  ],
+  [
+   "4 x 100 m freestyle relay",
+   1
+  ],
+  [
+   "4 x 100 m medley relay",
+   1
+  ],
+  [
+   "4 x 100 metres relay",
+   1
+  ],
+  [
+   "4 x 200 m freestyle relay",
+   1
+  ],
+  [
+   "4 x 400 metres relay",
+   1
+  ],
+  [
+   "4 �quipes",
+   1
+  ],
+  [
+   "400 m freestyle",
+   1
+  ],
+  [
+   "400 m individual medley",
+   1
+  ],
+  [
+   "400 metres",
+   1
+  ],
+  [
+   "400 metres hurdles",
+   1
+  ],
+  [
+   "470",
+   1
+  ],
+  [
+   "49er",
+   1
+  ],
+  [
+   "49erFX",
+   1
+  ],
+  [
+   "5 Minutes Short Film",
+   1
+  ],
+  [
+   "50 m freestyle",
+   1
+  ],
+  [
+   "50 Meter Race",
+   1
+  ],
+  [
+   "50 metre rifle three positions",
+   1
+  ],
+  [
+   "5000 metres",
+   1
+  ],
+  [
+   "51 kg",
+   1
+  ],
+  [
+   "53 kg",
+   1
+  ],
+  [
+   "54 kg",
+   1
+  ],
+  [
+   "58 kg",
+   1
+  ],
+  [
+   "59 kg",
+   1
+  ],
+  [
+   "61 kg",
+   1
+  ],
+  [
+   "62 kg",
+   1
+  ],
+  [
+   "63.5 kg",
+   1
+  ],
+  [
+   "65 kg",
+   1
+  ],
+  [
+   "66 kg",
+   1
+  ],
+  [
+   "73 kg",
+   1
+  ],
+  [
+   "74 kg",
+   1
+  ],
+  [
+   "75 kg",
+   1
+  ],
+  [
+   "76 kg",
+   1
+  ],
+  [
+   "77 kg",
+   1
+  ],
+  [
+   "800 m freestyle",
+   1
+  ],
+  [
+   "800 metres",
+   1
+  ],
+  [
+   "80's - Costume",
+   1
+  ],
+  [
+   "80's - Flash Mob / Dance Performance",
+   1
+  ],
+  [
+   "80's - Revenue Collection",
+   1
+  ],
+  [
+   "80's - Stall Decoration",
+   1
+  ],
+  [
+   "80's - Variety Food & Taste",
+   1
+  ],
+  [
+   "81 kg",
+   1
+  ],
+  [
+   "86 kg",
+   1
+  ],
+  [
+   "87 kg",
+   1
+  ],
+  [
+   "89 kg",
+   1
+  ],
+  [
+   "92 kg",
+   1
+  ],
+  [
+   "97 kg",
+   1
+  ],
+  [
+   "97 kg (Men's Greco-Roman)",
+   1
+  ],
+  [
+   "Adikkuripp rajana",
+   1
+  ],
+  [
+   "Arabanamutt",
+   1
+  ],
+  [
+   "Arabi Ganam (Boys)",
+   1
+  ],
+  [
+   "Arabi Ganam (Girls)",
+   1
+  ],
+  [
+   "Archery Individual",
+   1
+  ],
+  [
+   "Archery Team",
+   1
+  ],
+  [
+   "Art Installation",
+   1
+  ],
+  [
+   "Badminton Doubles",
+   1
+  ],
+  [
+   "Badminton Singles",
+   1
+  ],
+  [
+   "Balance beam",
+   1
+  ],
+  [
+   "Ball Basketting",
+   1
+  ],
+  [
+   "Ball Passing",
+   1
+  ],
+  [
+   "Bank Vili",
+   1
+  ],
+  [
+   "Basketball Tournament",
+   1
+  ],
+  [
+   "B-Boys",
+   1
+  ],
+  [
+   "Beach",
+   1
+  ],
+  [
+   "Beary Song",
+   1
+  ],
+  [
+   "Beary Speech",
+   1
+  ],
+  [
+   "Best Cinematography",
+   1
+  ],
+  [
+   "B-Girls",
+   1
+  ],
+  [
+   "BGMI",
+   1
+  ],
+  [
+   "Bhakthi Ganam",
+   1
+  ],
+  [
+   "Bhavana",
+   1
+  ],
+  [
+   "Bible Quiz Juniors",
+   1
+  ],
+  [
+   "Bible Quiz Seniors",
+   1
+  ],
+  [
+   "Bible Quiz Writing",
+   1
+  ],
+  [
+   "Bible Quiz_1",
+   1
+  ],
+  [
+   "Bible Test",
+   1
+  ],
+  [
+   "Blind Typing",
+   1
+  ],
+  [
+   "Boxing 50 kg",
+   1
+  ],
+  [
+   "Boxing 57 kg",
+   1
+  ],
+  [
+   "Boxing 60 kg",
+   1
+  ],
+  [
+   "Boxing 71 kg",
+   1
+  ],
+  [
+   "Boxing 80 kg",
+   1
+  ],
+  [
+   "Brand Raise",
+   1
+  ],
+  [
+   "Burdha",
+   1
+  ],
+  [
+   "C-1",
+   1
+  ],
+  [
+   "C-1 1000 metres",
+   1
+  ],
+  [
+   "C-1 200 metres",
+   1
+  ],
+  [
+   "C-2 500 metres",
+   1
+  ],
+  [
+   "Caption Making",
+   1
+  ],
+  [
+   "Cartoon Competition",
+   1
+  ],
+  [
+   "Ceremony Participation",
+   1
+  ],
+  [
+   "Chakyarkooth",
+   1
+  ],
+  [
+   "Champuprabhashanam",
+   1
+  ],
+  [
+   "Cinema Song Visualisation",
+   1
+  ],
+  [
+   "Cinematic Dance Solo",
+   1
+  ],
+  [
+   "Clarnet",
+   1
+  ],
+  [
+   "Combined",
+   1
+  ],
+  [
+   "Comedy Skit",
+   1
+  ],
+  [
+   "Committee",
+   1
+  ],
+  [
+   "Conversation",
+   1
+  ],
+  [
+   "Coxless four",
+   1
+  ],
+  [
+   "Coxless pair",
+   1
+  ],
+  [
+   "Cricket Ball Throw",
+   1
+  ],
+  [
+   "Cross-country",
+   1
+  ],
+  [
+   "Cultural Programme",
+   1
+  ],
+  [
+   "Dance Reel Competition",
+   1
+  ],
+  [
+   "Daphmutt",
+   1
+  ],
+  [
+   "Debugging",
+   1
+  ],
+  [
+   "Decathlon",
+   1
+  ],
+  [
+   "Double sculls",
+   1
+  ],
+  [
+   "Dramatization",
+   1
+  ],
+  [
+   "Drawing /coloring",
+   1
+  ],
+  [
+   "Drawing/Coloring",
+   1
+  ],
+  [
+   "Dress Competition",
+   1
+  ],
+  [
+   "E.Football",
+   1
+  ],
+  [
+   "Eight",
+   1
+  ],
+  [
+   "Election",
+   1
+  ],
+  [
+   "Elocation English",
+   1
+  ],
+  [
+   "Elocation Malayalam",
+   1
+  ],
+  [
+   "ELOCUTION (SPEECH)",
+   1
+  ],
+  [
+   "Elocution 2",
+   1
+  ],
+  [
+   "Elucation English",
+   1
+  ],
+  [
+   "Elucation Malayalam",
+   1
+  ],
+  [
+   "English Speech",
+   1
+  ],
+  [
+   "Escape The Room",
+   1
+  ],
+  [
+   "Essay Writing On The Spot",
+   1
+  ],
+  [
+   "Extra-lightweight (48 kg)",
+   1
+  ],
+  [
+   "Extra-lightweight (60 kg)",
+   1
+  ],
+  [
+   "FACE PAINTING",
+   1
+  ],
+  [
+   "Female Solo",
+   1
+  ],
+  [
+   "Field hockey Tournament",
+   1
+  ],
+  [
+   "Film Song (With Karaoke)",
+   1
+  ],
+  [
+   "Flock song",
+   1
+  ],
+  [
+   "Floor exercise",
+   1
+  ],
+  [
+   "Football Tournament",
+   1
+  ],
+  [
+   "Formula Kite",
+   1
+  ],
+  [
+   "Freestyle",
+   1
+  ],
+  [
+   "Ganitha Keli",
+   1
+  ],
+  [
+   "Gassal",
+   1
+  ],
+  [
+   "Gitar",
+   1
+  ],
+  [
+   "Goal Box",
+   1
+  ],
+  [
+   "Golf Individual",
+   1
+  ],
+  [
+   "Group all-around",
+   1
+  ],
+  [
+   "Group Cinematic Dance",
+   1
+  ],
+  [
+   "Group Folk Dance",
+   1
+  ],
+  [
+   "Group Quiz - Cat 1",
+   1
+  ],
+  [
+   "Group Quiz - Cat 2",
+   1
+  ],
+  [
+   "Group Song-Female",
+   1
+  ],
+  [
+   "Group Song-Male 1",
+   1
+  ],
+  [
+   "Gymnastics Individual",
+   1
+  ],
+  [
+   "Half-heavyweight (100 kg)",
+   1
+  ],
+  [
+   "Half-heavyweight (78 kg)",
+   1
+  ],
+  [
+   "Half-lightweight (52 kg)",
+   1
+  ],
+  [
+   "Half-lightweight (66 kg)",
+   1
+  ],
+  [
+   "Half-middleweight (63 kg)",
+   1
+  ],
+  [
+   "Half-middleweight (81 kg)",
+   1
+  ],
+  [
+   "Hammer throw",
+   1
+  ],
+  [
+   "Hand Writing Hindi",
+   1
+  ],
+  [
+   "Handball Tournament",
+   1
+  ],
+  [
+   "Handwriting Malayalam",
+   1
+  ],
+  [
+   "Heavyweight (+100 kg)",
+   1
+  ],
+  [
+   "Heavyweight (+78 kg)",
+   1
+  ],
+  [
+   "Heptathlon",
+   1
+  ],
+  [
+   "Hifz",
+   1
+  ],
+  [
+   "Horizontal bar",
+   1
+  ],
+  [
+   "Individual all-around",
+   1
+  ],
+  [
+   "Individual all-around (Rhythmic gymnastics)",
+   1
+  ],
+  [
+   "Individual dressage",
+   1
+  ],
+  [
+   "Individual �p�e",
+   1
+  ],
+  [
+   "Individual eventing",
+   1
+  ],
+  [
+   "Individual foil",
+   1
+  ],
+  [
+   "Individual jumping",
+   1
+  ],
+  [
+   "Individual sabre",
+   1
+  ],
+  [
+   "Instrument Music - Electronics",
+   1
+  ],
+  [
+   "Instrument Music - Strings",
+   1
+  ],
+  [
+   "Instrument Music Laya Eastern Type",
+   1
+  ],
+  [
+   "Instrument Music Laya Western Type",
+   1
+  ],
+  [
+   "Instrument Music Percusion",
+   1
+  ],
+  [
+   "Instrument Music String Type",
+   1
+  ],
+  [
+   "Instrument Music Wind Type",
+   1
+  ],
+  [
+   "Instrumental Laya Type Eastern",
+   1
+  ],
+  [
+   "Instrumental Laya Type Western",
+   1
+  ],
+  [
+   "Instrumental Music - KEY",
+   1
+  ],
+  [
+   "Instrumental Music - LAYA",
+   1
+  ],
+  [
+   "Instrumental Music (Laya - Eastern Type)",
+   1
+  ],
+  [
+   "Instrumental Music (Laya - Western Type)",
+   1
+  ],
+  [
+   "Instrumental Music (Laya Classical)",
+   1
+  ],
+  [
+   "Instrumental Music (Laya Western)",
+   1
+  ],
+  [
+   "Instrumental Music Electronic",
+   1
+  ],
+  [
+   "Instrumental Music Laya",
+   1
+  ],
+  [
+   "Instrumental String Type",
+   1
+  ],
+  [
+   "Instrumental Wind Type",
+   1
+  ],
+  [
+   "Intermediate Bible Quiz Writing",
+   1
+  ],
+  [
+   "Intermediate Bible Verse Writing",
+   1
+  ],
+  [
+   "Intermediate Elocution",
+   1
+  ],
+  [
+   "Intermediate Essay Writing",
+   1
+  ],
+  [
+   "Intermediate Poem Writing",
+   1
+  ],
+  [
+   "Intermediate Solo Boys",
+   1
+  ],
+  [
+   "Intermediate Solo Girls",
+   1
+  ],
+  [
+   "Intermediate Speech",
+   1
+  ],
+  [
+   "Intermediate Story Writing",
+   1
+  ],
+  [
+   "IQFoil",
+   1
+  ],
+  [
+   "Joint Secretary",
+   1
+  ],
+  [
+   "Judo Team",
+   1
+  ],
+  [
+   "Junior Bible Quiz Writing",
+   1
+  ],
+  [
+   "Junior Bible Verse Writing",
+   1
+  ],
+  [
+   "Junior Essay Writing",
+   1
+  ],
+  [
+   "Junior Poem Writing",
+   1
+  ],
+  [
+   "Junior Solo Boys",
+   1
+  ],
+  [
+   "Junior Solo Girls",
+   1
+  ],
+  [
+   "Junior Speech",
+   1
+  ],
+  [
+   "Junior Story Writing",
+   1
+  ],
+  [
+   "K-1",
+   1
+  ],
+  [
+   "K-1 1000 metres",
+   1
+  ],
+  [
+   "K-1 500 metres",
+   1
+  ],
+  [
+   "K-2 500 metres",
+   1
+  ],
+  [
+   "K-4 500 metres",
+   1
+  ],
+  [
+   "Kannada Song",
+   1
+  ],
+  [
+   "Kannada Speech",
+   1
+  ],
+  [
+   "Kathakali song",
+   1
+  ],
+  [
+   "Kavitha parayanam",
+   1
+  ],
+  [
+   "Kayak cross",
+   1
+  ],
+  [
+   "Kayyezhuth",
+   1
+  ],
+  [
+   "Keirin",
+   1
+  ],
+  [
+   "Kranthi Geethe",
+   1
+  ],
+  [
+   "Kuchupudi",
+   1
+  ],
+  [
+   "Laser",
+   1
+  ],
+  [
+   "Laser radial",
+   1
+  ],
+  [
+   "Lemon & Spoon",
+   1
+  ],
+  [
+   "Lightweight (57 kg)",
+   1
+  ],
+  [
+   "Lightweight (73 kg)",
+   1
+  ],
+  [
+   "Lightweight double sculls",
+   1
+  ],
+  [
+   "Madhsong",
+   1
+  ],
+  [
+   "Madison",
+   1
+  ],
+  [
+   "Malayalam Song",
+   1
+  ],
+  [
+   "Malayalam speech",
+   1
+  ],
+  [
+   "Male Solo",
+   1
+  ],
+  [
+   "Mappilappatt",
+   1
+  ],
+  [
+   "MappilaSong",
+   1
+  ],
+  [
+   "Marathon walk relay",
+   1
+  ],
+  [
+   "Mashapp",
+   1
+  ],
+  [
+   "Mass Painting",
+   1
+  ],
+  [
+   "Memory Challenge",
+   1
+  ],
+  [
+   "Men 3x3",
+   1
+  ],
+  [
+   "Men's",
+   1
+  ],
+  [
+   "Middleweight (70 kg)",
+   1
+  ],
+  [
+   "Middleweight (90 kg)",
+   1
+  ],
+  [
+   "Miniature Making",
+   1
+  ],
+  [
+   "Most Creative Concept",
+   1
+  ],
+  [
+   "Mrudangam",
+   1
+  ],
+  [
+   "Music Laya Classical",
+   1
+  ],
+  [
+   "Music Laya Western",
+   1
+  ],
+  [
+   "Nacra 17",
+   1
+  ],
+  [
+   "Nadanpatt",
+   1
+  ],
+  [
+   "Nadhaswaram",
+   1
+  ],
+  [
+   "Nangyarkooth",
+   1
+  ],
+  [
+   "Newspaper Costume Modeling",
+   1
+  ],
+  [
+   "Nigandu nirmanam",
+   1
+  ],
+  [
+   "Nimisha prasangam",
+   1
+  ],
+  [
+   "Oil color drawing",
+   1
+  ],
+  [
+   "Omnium",
+   1
+  ],
+  [
+   "One Leg Race",
+   1
+  ],
+  [
+   "Paattakam",
+   1
+  ],
+  [
+   "Padappat",
+   1
+  ],
+  [
+   "Padhakeli",
+   1
+  ],
+  [
+   "Padhanirmanam",
+   1
+  ],
+  [
+   "Padhappayatt",
+   1
+  ],
+  [
+   "Padyam Chollal (Boys)",
+   1
+  ],
+  [
+   "Padyam Chollal(Girls)",
+   1
+  ],
+  [
+   "Painting On The Spot",
+   1
+  ],
+  [
+   "Panchavadhyam",
+   1
+  ],
+  [
+   "Parallel bars",
+   1
+  ],
+  [
+   "Parijamutt",
+   1
+  ],
+  [
+   "Park",
+   1
+  ],
+  [
+   "Pixtempore",
+   1
+  ],
+  [
+   "Poem recitation Arabic",
+   1
+  ],
+  [
+   "Poem recitation Hindi",
+   1
+  ],
+  [
+   "Poem recitation. Ml",
+   1
+  ],
+  [
+   "POETRY ON CANVAS",
+   1
+  ],
+  [
+   "Pole vault",
+   1
+  ],
+  [
+   "Pommel horse",
+   1
+  ],
+  [
+   "Poster Design_1",
+   1
+  ],
+  [
+   "Poster Painting",
+   1
+  ],
+  [
+   "President",
+   1
+  ],
+  [
+   "Psychology Exhibition",
+   1
+  ],
+  [
+   "QA Old Page Test",
+   1
+  ],
+  [
+   "QA Test Competition",
+   1
+  ],
+  [
+   "Qawali",
+   1
+  ],
+  [
+   "Qirath",
+   1
+  ],
+  [
+   "Quadruple sculls",
+   1
+  ],
+  [
+   "Quiz Competition",
+   1
+  ],
+  [
+   "Quran Parayanam",
+   1
+  ],
+  [
+   "Quran Quiz",
+   1
+  ],
+  [
+   "Race",
+   1
+  ],
+  [
+   "Reading Arabic",
+   1
+  ],
+  [
+   "Reading English",
+   1
+  ],
+  [
+   "Reading Hindi",
+   1
+  ],
+  [
+   "Reading Malayalam",
+   1
+  ],
+  [
+   "REDDITO 2K24 - Business Quiz",
+   1
+  ],
+  [
+   "Relay (4x100 Meters)",
+   1
+  ],
+  [
+   "Relay (4x50 Meters)",
+   1
+  ],
+  [
+   "Riddle",
+   1
+  ],
+  [
+   "Rings",
+   1
+  ],
+  [
+   "Road race",
+   1
+  ],
+  [
+   "Rugby sevens Tournament",
+   1
+  ],
+  [
+   "Secretary",
+   1
+  ],
+  [
+   "Seniors Bible Quiz Writing",
+   1
+  ],
+  [
+   "Seniors Bible Verse Writing",
+   1
+  ],
+  [
+   "Seniors Essay Writing",
+   1
+  ],
+  [
+   "Seniors Poem Writing",
+   1
+  ],
+  [
+   "Seniors Solo Boys",
+   1
+  ],
+  [
+   "Seniors Solo Girls",
+   1
+  ],
+  [
+   "Seniors Speech",
+   1
+  ],
+  [
+   "Seniors Story Writing",
+   1
+  ],
+  [
+   "Shortboard",
+   1
+  ],
+  [
+   "Single sculls",
+   1
+  ],
+  [
+   "Skeet",
+   1
+  ],
+  [
+   "Skeet team",
+   1
+  ],
+  [
+   "Softball Throw",
+   1
+  ],
+  [
+   "Solo (Female)",
+   1
+  ],
+  [
+   "Solo (Male)",
+   1
+  ],
+  [
+   "Song Orchestra",
+   1
+  ],
+  [
+   "Song Vocals",
+   1
+  ],
+  [
+   "Song_1",
+   1
+  ],
+  [
+   "Speech_1",
+   1
+  ],
+  [
+   "Speed",
+   1
+  ],
+  [
+   "Sprint",
+   1
+  ],
+  [
+   "Story Telling English",
+   1
+  ],
+  [
+   "Story telling performance",
+   1
+  ],
+  [
+   "Street",
+   1
+  ],
+  [
+   "Super Seniors Bible Quiz Writing",
+   1
+  ],
+  [
+   "Super Seniors Bible Verse Writing",
+   1
+  ],
+  [
+   "Super Seniors Essay Writing",
+   1
+  ],
+  [
+   "Super Seniors Poem Writing",
+   1
+  ],
+  [
+   "Super Seniors Solo Boys",
+   1
+  ],
+  [
+   "Super Seniors solo Girls",
+   1
+  ],
+  [
+   "Super Seniors Speech",
+   1
+  ],
+  [
+   "Super Seniors Story Writing",
+   1
+  ],
+  [
+   "Sweet Picking",
+   1
+  ],
+  [
+   "Synchronized 10 m platform",
+   1
+  ],
+  [
+   "Synchronized 3 m springboard",
+   1
+  ],
+  [
+   "Table Talk",
+   1
+  ],
+  [
+   "Table tennis Doubles",
+   1
+  ],
+  [
+   "Table tennis Singles",
+   1
+  ],
+  [
+   "Table tennis Team",
+   1
+  ],
+  [
+   "Taekwondo 49 kg",
+   1
+  ],
+  [
+   "Taekwondo 57 kg",
+   1
+  ],
+  [
+   "Taekwondo 67 kg",
+   1
+  ],
+  [
+   "Taekwondo 68 kg",
+   1
+  ],
+  [
+   "Taekwondo 80 kg",
+   1
+  ],
+  [
+   "Talent Test",
+   1
+  ],
+  [
+   "Team all-around",
+   1
+  ],
+  [
+   "Team dressage",
+   1
+  ],
+  [
+   "Team �p�e",
+   1
+  ],
+  [
+   "Team eventing",
+   1
+  ],
+  [
+   "Team foil",
+   1
+  ],
+  [
+   "Team jumping",
+   1
+  ],
+  [
+   "Team Participation",
+   1
+  ],
+  [
+   "Team pursuit",
+   1
+  ],
+  [
+   "Team sabre",
+   1
+  ],
+  [
+   "Team sprint",
+   1
+  ],
+  [
+   "Tennis Doubles",
+   1
+  ],
+  [
+   "Tennis Singles",
+   1
+  ],
+  [
+   "Test Solo",
+   1
+  ],
+  [
+   "TEst Speech",
+   1
+  ],
+  [
+   "Thajweed",
+   1
+  ],
+  [
+   "Tharjama ( Arabic)",
+   1
+  ],
+  [
+   "Tharjama (Arabic)",
+   1
+  ],
+  [
+   "The AD - ZAP show (Reels making competition)",
+   1
+  ],
+  [
+   "Three Leg Race",
+   1
+  ],
+  [
+   "Time trial",
+   1
+  ],
+  [
+   "Trap",
+   1
+  ],
+  [
+   "Trash to Treasure",
+   1
+  ],
+  [
+   "Treasure hunt",
+   1
+  ],
+  [
+   "Tressurer",
+   1
+  ],
+  [
+   "Triathlon Individual",
+   1
+  ],
+  [
+   "Tripple",
+   1
+  ],
+  [
+   "Uneven bars",
+   1
+  ],
+  [
+   "Urdu Song",
+   1
+  ],
+  [
+   "Urdu Speech",
+   1
+  ],
+  [
+   "Vanchipatt",
+   1
+  ],
+  [
+   "Vandhematharam",
+   1
+  ],
+  [
+   "Vattappatt",
+   1
+  ],
+  [
+   "Vault",
+   1
+  ],
+  [
+   "Verse Writing (Eng)",
+   1
+  ],
+  [
+   "Verse Writing (Mal)",
+   1
+  ],
+  [
+   "Verses Recitations",
+   1
+  ],
+  [
+   "Verses Telling",
+   1
+  ],
+  [
+   "Verses Writing_1",
+   1
+  ],
+  [
+   "VERSIFICATION (ENGLISH)",
+   1
+  ],
+  [
+   "Vice President",
+   1
+  ],
+  [
+   "Video Contest",
+   1
+  ],
+  [
+   "Vivarthanam",
+   1
+  ],
+  [
+   "Volleyball Tournament",
+   1
+  ],
+  [
+   "Volunteer",
+   1
+  ],
+  [
+   "Vrindavadhyam",
+   1
+  ],
+  [
+   "Water Color Drawing",
+   1
+  ],
+  [
+   "Water polo Tournament",
+   1
+  ],
+  [
+   "Weightlifting 49 kg",
+   1
+  ],
+  [
+   "Weightlifting 71 kg",
+   1
+  ],
+  [
+   "Women 3x3",
+   1
+  ],
+  [
+   "Women's",
+   1
+  ],
+  [
+   "Wrestling 50 kg",
+   1
+  ],
+  [
+   "Wrestling 57 kg",
+   1
+  ],
+  [
+   "Wrestling 60 kg",
+   1
+  ],
+  [
+   "Wrestling 67 kg",
+   1
+  ],
+  [
+   "Wrestling 68 kg",
+   1
+  ],
+  [
+   "Writing Arabic",
+   1
+  ]
+ ]
+}
